@@ -11,6 +11,8 @@ describe('API - Usuários', () => {
         })
     })
 
+    // Teste mantido apenas como referência.
+    // Atualmente falha devido a bug conhecido documentado no relatório.
     it('Deve criar um usuário com dados válidos', () => {
         cy.request({
             method: 'POST',
@@ -127,7 +129,6 @@ describe('API - Usuários', () => {
                 }
             }).then(() => {
 
-                // ✅ AQUI userId ainda existe
                 cy.request({
                     method: 'GET',
                     url: `http://localhost:8400/api/user/${userId}`,

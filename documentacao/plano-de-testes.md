@@ -43,21 +43,25 @@ Para o cadastro de usuário, os seguintes campos são obrigatórios:
 ## 5. Tipos de Testes Executados
 
 ### 5.1 Testes Manuais
+
 - Testes exploratórios no frontend
 - Validação visual e de usabilidade
 - Identificação de falhas funcionais
 
 ### 5.2 Testes Funcionais
+
 - Fluxo feliz de cadastro de usuário
 - Validação de campos obrigatórios
 - Validação de mensagens de erro
 
 ### 5.3 Testes Automatizados – Frontend (E2E)
+
 - Automatização de cenários críticos do cadastro de usuário
 - Simulação da navegação real do usuário
 - Validação de comportamento da interface
 
 ### 5.4 Testes Automatizados – API
+
 - Validação de status codes
 - Validação de payloads e respostas
 - Testes de criação, consulta, atualização e exclusão de usuários
